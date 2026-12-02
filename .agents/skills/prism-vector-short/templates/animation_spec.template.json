@@ -1,0 +1,85 @@
+{
+  "$schema": "https://prism-vector-studio/schemas/animation_spec.v3.json",
+  "meta": {
+    "project_id": "example_short_v3",
+    "title": "Untitled Science Short",
+    "skill_version": "3.0.0",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "duration_sec": 0.0,
+    "audio_path": "audio/voice.wav",
+    "transcript_path": "specs/transcript.json",
+    "eight_director_plan_path": "specs/8_director_plan.md"
+  },
+  "eight_director_signoff": {
+    "film_director": "3-to-5 Act structure, scene transition boundaries, and continuous intra-scene camera flow approved.",
+    "creative_director": "Visual identity, tilted top ribbon banners, and bottom context pills locked to narration.",
+    "art_director": "4-plane parallax environments and high-contrast Act palettes (Delta-Luma >= 18) approved.",
+    "animation_director": "30 FPS motion curves, natural low-elbow gestures, 32% readability holds, and 1-frame switches locked.",
+    "cinematography_dp_director": "Virtual focal lengths (24mm-200mm LOD 0-3) and unbroken intra-scene camera zooms specified.",
+    "technical_director": "Cairo/NumPy/FFmpeg rendering, z-index layering, X-ray overlays, and frame-locked stereo WAV foley verified.",
+    "story_director": "Phrase-by-phrase narration mapping (setup, escalation, reveal, payoff) verified.",
+    "character_director": "UniversalCharacterRigV7 CharacterDNA presets/custom parameters, yaw_deg turnaround, and 5-mode eyelids cast."
+  },
+  "scientific_guardrails": {
+    "verified_facts": [],
+    "visual_metaphors": []
+  },
+  "character_cast": {
+    "protagonist": {
+      "rig_engine": "UniversalCharacterRigV7",
+      "preset": "forssmann_doctor_1929",
+      "dna_overrides": {
+        "eye_mode": "hooded_sclera",
+        "top_style": "lab_coat",
+        "shoulder_w": 164.0,
+        "waist_w": 118.0
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "SH01",
+      "act": "Act I — Hook",
+      "start_s": 0.0,
+      "end_s": 5.5,
+      "narration_phrase": "Exact spoken narration lines covered by this continuous shot.",
+      "palette": "Palette B — High-Stress / Clinical Drama",
+      "camera": {
+        "framing": "continuous_dolly_zoom",
+        "start_lens_mm": 35,
+        "end_lens_mm": 85,
+        "start_lod": 1,
+        "end_lod": 2
+      },
+      "environment": {
+        "parallax_far": "distant_skyline_or_ward_windows",
+        "parallax_mid": "architectural_columns_cabinets_cornices",
+        "stage": "primary_action_floor_and_interactive_props",
+        "foreground": "depth_framing_vignette"
+      },
+      "character_states": [
+        {
+          "character_id": "protagonist",
+          "yaw_deg": 30.0,
+          "uarm_L_rot": 104.0,
+          "farm_L_rot": -22.0,
+          "uarm_R_rot": 76.0,
+          "farm_R_rot": -132.0,
+          "hand_L": "open_palm",
+          "hand_R": "open_palm",
+          "eye_mode": "hooded_sclera",
+          "mouth_mode": "calm_oval"
+        }
+      ],
+      "typography": {
+        "top_ribbon": "LOCATION & YEAR",
+        "bottom_pill": "KEY NARRATIVE CONTEXT"
+      },
+      "sfx_cues": [
+        {"t_s": 0.15, "type": "ui_pop", "description": "Ribbon banner reveal"}
+      ]
+    }
+  ]
+}

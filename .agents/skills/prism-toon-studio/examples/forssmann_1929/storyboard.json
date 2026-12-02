@@ -1,0 +1,157 @@
+{
+  "title": "The Doctor Who Catheterized His Own Heart (1929)",
+  "fps": 30,
+  "end_pad": 0.68,
+  "lowercase": true,
+  "scenes": [
+    {
+      "id": "setup",
+      "start_word": 0,
+      "set": "operating_room",
+      "mood": "day",
+      "cast": [
+        {"id": "nurse", "type": "nurse", "x": 380, "y": 1610, "scale": 0.96, "z": 0.98, "turn": 0.45, "pose": "stand", "expr": "determined"},
+        {"id": "doc", "type": "young_doctor", "x": 680, "y": 1620, "scale": 1.0, "z": 0.97, "turn": -0.42, "pose": "stand", "expr": "earnest", "talk": true}
+      ],
+      "keys": [
+        {"w": 0, "frame": [775, 1270, 1180]},
+        {"w": 2, "frame": "two"},
+        {"w": 10, "frame": "nurse"},
+        {"w": 21, "frame": [460, 1220, 1520]}
+      ],
+      "acts": [
+        {"w": 2, "who": "doc", "pose": "present", "expr": "smile"},
+        {"w": 10, "who": "doc", "talk": false, "expr": "neutral"},
+        {"w": 10, "who": "nurse", "pose": "point", "expr": "determined", "talk": true},
+        {"w": 21, "who": "nurse", "talk": false, "x": 305, "y": 1525, "dur": 0.9, "pose": "lie", "turn": 0.0, "expr": "scared", "straps": true},
+        {"w": 21, "who": "doc", "pose": "hold", "hold": "tube", "expr": "smug", "turn": -0.45}
+      ],
+      "ribbons": [
+        {"t0": 0.2, "t1": 3.8, "text": "1929 — EBERSWALDE", "sub": "DR. WERNER FORSSMANN", "y": 195, "bg": "#FACC15", "fg": "#1E1B4B"}
+      ]
+    },
+    {
+      "id": "self_exp",
+      "start_word": 29,
+      "set": "operating_room",
+      "mood": "night",
+      "cast": [
+        {"id": "nurse", "type": "nurse", "x": 305, "y": 1525, "scale": 0.96, "z": 0.99, "turn": 0.0, "pose": "lie", "expr": "shocked", "straps": true},
+        {"id": "doc", "type": "young_doctor", "x": 575, "y": 1620, "scale": 1.0, "z": 0.96, "turn": -0.45, "pose": "stand", "expr": "determined"}
+      ],
+      "keys": [
+        {"w": 29, "frame": [500, 1250, 1520]},
+        {"w": 39, "frame": "doc"},
+        {"w": 44, "frame": [625, 1185, 1220]},
+        {"w": 52, "frame": [620, 1180, 1200]}
+      ],
+      "acts": [
+        {"w": 31, "who": "doc", "turn": 0.45, "pose": "hold", "hold": "syringe", "expr": "focused"},
+        {"w": 39, "who": "doc", "pose": "inject", "hold": "syringe", "expr": "determined"},
+        {"w": 44, "who": "doc", "pose": "inject", "hold": "scalpel", "expr": "pain"},
+        {"w": 51, "who": "doc", "pose": "feed", "hold": "tube", "attach": "catheter", "expr": "focused"}
+      ],
+      "fx": [
+        {"t0": 14.5, "t1": 15.8, "who": "doc", "part": "head", "kind": "shock_lines", "dy": 0.0}
+      ],
+      "callouts": [
+        {"t0": 21.3, "t1": 27.7, "who": "doc", "part": "elbowF", "center": [765, 1080], "r": 128, "kind": "vein", "border": "#FACC15"}
+      ],
+      "ribbons": [
+        {"t0": 23.4, "t1": 27.6, "text": "65 CM CATHETER", "sub": "FED UP BRACHIAL VEIN", "y": 195, "bg": "#FACC15", "fg": "#1E1B4B"}
+      ]
+    },
+    {
+      "id": "stairs",
+      "start_word": 60,
+      "set": "hospital_stairs",
+      "mood": "night",
+      "cast": [
+        {"id": "nurse", "type": "nurse", "x": 110, "y": 1280, "scale": 0.94, "z": 0.98, "turn": 0.45, "pose": "run", "expr": "furious"},
+        {"id": "doc", "type": "young_doctor", "x": 270, "y": 1330, "scale": 0.98, "z": 0.97, "turn": 0.45, "pose": "walk", "attach": "catheter", "expr": "determined"}
+      ],
+      "keys": [
+        {"w": 60, "frame": [460, 1180, 1550]},
+        {"w": 68, "frame": [620, 1280, 1500]},
+        {"w": 77, "frame": [560, 1260, 1580]}
+      ],
+      "acts": [
+        {"w": 61, "who": "doc", "x": 810, "y": 1620, "dur": 5.2, "pose": "walk", "attach": "catheter"},
+        {"w": 72, "who": "doc", "expr": "focused"},
+        {"w": 74, "who": "nurse", "x": 540, "y": 1490, "dur": 3.4, "pose": "run", "expr": "furious"}
+      ],
+      "fx": [
+        {"t0": 34.4, "t1": 36.9, "who": "nurse", "part": "head", "kind": "anger_burst", "dy": -85.0}
+      ]
+    },
+    {
+      "id": "dogma",
+      "start_word": 81,
+      "set": "xray_room",
+      "mood": "night",
+      "cast": [
+        {"id": "chief", "type": "chief", "x": 290, "y": 1620, "scale": 1.0, "z": 0.97, "turn": 0.42, "pose": "point", "expr": "stern", "talk": true},
+        {"id": "elder", "type": "elder", "x": 790, "y": 1620, "scale": 0.98, "z": 0.97, "turn": -0.42, "pose": "shrug", "expr": "worried"}
+      ],
+      "keys": [
+        {"w": 81, "frame": "two"},
+        {"w": 88, "frame": [680, 960, 1260]}
+      ],
+      "acts": [
+        {"w": 86, "who": "elder", "expr": "scared", "pose": "hands_up"},
+        {"w": 90, "who": "chief", "expr": "angry", "talk": false}
+      ],
+      "ribbons": [
+        {"t0": 38.4, "t1": 42.2, "text": "MEDICAL DOGMA (1929)", "sub": "TOUCHING THE HEART = FATAL", "y": 195, "bg": "#EF4444", "fg": "#FFFFFF"}
+      ]
+    },
+    {
+      "id": "xray_proof",
+      "start_word": 94,
+      "set": "xray_room",
+      "mood": "golden",
+      "calm": true,
+      "bloom": 0.72,
+      "cast": [
+        {"id": "doc", "type": "young_doctor", "x": 295, "y": 1620, "scale": 1.02, "z": 0.97, "turn": 0.42, "pose": "present", "attach": "catheter", "expr": "proud"}
+      ],
+      "keys": [
+        {"w": 94, "frame": [540, 1120, 1450]},
+        {"w": 100, "frame": [550, 1100, 1340]}
+      ],
+      "acts": [
+        {"w": 100, "who": "doc", "pose": "arms_crossed", "expr": "proud"}
+      ],
+      "fx": [
+        {"t0": 45.4, "t1": 48.3, "pos": [545, 905], "kind": "pulse_rings"}
+      ],
+      "callouts": [
+        {"t0": 43.2, "t1": 48.3, "anchor": [545, 905], "center": [725, 755], "r": 142, "kind": "heart", "border": "#34D399"}
+      ]
+    },
+    {
+      "id": "reward",
+      "start_word": 108,
+      "set": "hospital_office",
+      "mood": "sunset",
+      "calm": true,
+      "cast": [
+        {"id": "chief", "type": "chief", "x": 265, "y": 1610, "scale": 1.0, "z": 0.97, "turn": 0.42, "pose": "hold", "hold": "stamp", "expr": "angry", "talk": true},
+        {"id": "doc", "type": "young_doctor", "x": 800, "y": 1620, "scale": 1.0, "z": 0.97, "turn": -0.42, "pose": "hold", "hold": "xray_film", "expr": "sad"}
+      ],
+      "keys": [
+        {"w": 108, "frame": "two"},
+        {"w": 112, "frame": [360, 1220, 1200]},
+        {"w": 117, "frame": "doc"}
+      ],
+      "acts": [
+        {"w": 112, "who": "chief", "pose": "point", "expr": "angry"},
+        {"w": 113, "who": "chief", "pose": "shrug", "expr": "laughing", "hold": null},
+        {"w": 115, "who": "doc", "pose": "shrug", "expr": "deadpan", "hold": null}
+      ],
+      "ribbons": [
+        {"t0": 50.4, "t1": 54.8, "text": "FIRED -> UROLOGIST", "sub": "WON THE 1956 NOBEL PRIZE", "y": 195, "bg": "#FACC15", "fg": "#1E1B4B"}
+      ]
+    }
+  ]
+}
